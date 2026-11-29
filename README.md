@@ -173,73 +173,82 @@ every demo below is live and clickable, except redline engine, a command-line to
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://bidboard-amber.vercel.app"><img src="assets/bidboard.jpg" alt="Bidboard" width="100%"></a>
+      <br><b>Bidboard</b><br>
+      <sub>bid calendar and award reporting for a union plumbing contractor that never double counts</sub><br>
+      <sub>↗ <a href="https://bidboard-amber.vercel.app">bidboard-amber.vercel.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://boat-club-saas-demo.vercel.app"><img src="assets/boat-club-saas-demo.jpg" alt="Harborline" width="100%"></a>
       <br><b>Harborline</b><br>
       <sub>white-label boat club platform where the database keeps every club apart</sub><br>
       <sub>↗ <a href="https://boat-club-saas-demo.vercel.app">boat-club-saas-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://bid-intel-migration-demo.vercel.app"><img src="assets/bid-intel-migration-demo.jpg" alt="Bidmarker" width="100%"></a>
       <br><b>Bidmarker</b><br>
       <sub>bubble → Supabase migration with every privacy rule proven in SQL</sub><br>
       <sub>↗ <a href="https://bid-intel-migration-demo.vercel.app">bid-intel-migration-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://catalog-integrity-demo.vercel.app"><img src="assets/catalog-integrity-demo.jpg" alt="Inciva" width="100%"></a>
       <br><b>Inciva</b><br>
       <sub>database-enforced integrity for a 50k-product catalog</sub><br>
       <sub>↗ <a href="https://catalog-integrity-demo.vercel.app">catalog-integrity-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://job-reliability-demo.vercel.app"><img src="assets/job-reliability-demo.jpg" alt="Tunesmith" width="100%"></a>
       <br><b>Tunesmith</b><br>
       <sub>background jobs that are never lost and never paid for twice</sub><br>
       <sub>↗ <a href="https://job-reliability-demo.vercel.app">job-reliability-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://ehr-ghl-sync-demo.vercel.app"><img src="assets/ehr-ghl-sync-demo.jpg" alt="Lumen booking sync" width="100%"></a>
       <br><b>Lumen booking sync</b><br>
       <sub>eHR → CRM booking sync with clinical data stripped on arrival</sub><br>
       <sub>↗ <a href="https://ehr-ghl-sync-demo.vercel.app">ehr-ghl-sync-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://eviction-updates-demo.vercel.app"><img src="assets/eviction-updates-demo.jpg" alt="Docketlight" width="100%"></a>
       <br><b>Docketlight</b><br>
       <sub>multi-firm SaaS that texts owners as cases progress</sub><br>
       <sub>↗ <a href="https://eviction-updates-demo.vercel.app">eviction-updates-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://rules-registry-demo.vercel.app"><img src="assets/rules-registry-demo.jpg" alt="Rules Registry" width="100%"></a>
       <br><b>Rules Registry</b><br>
       <sub>sentence builder whose rules all live in Postgres</sub><br>
       <sub>↗ <a href="https://rules-registry-demo.vercel.app">rules-registry-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://fenwick-carbon-ledger.vercel.app"><img src="assets/carbon-ledger-demo.jpg" alt="Carbon Ledger" width="100%"></a>
       <br><b>Carbon Ledger</b><br>
       <sub>carbon accounts traced to each input row and gov.uk factor</sub><br>
       <sub>↗ <a href="https://fenwick-carbon-ledger.vercel.app">fenwick-carbon-ledger.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://voice-credits-billing-demo.vercel.app"><img src="assets/voice-credits-billing-demo.jpg" alt="Lampstand" width="100%"></a>
       <br><b>Lampstand</b><br>
       <sub>subscription billing on RevenueCat with a voice-minute ledger that can't be overspent</sub><br>
       <sub>↗ <a href="https://voice-credits-billing-demo.vercel.app">voice-credits-billing-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://held-payout-marketplace-demo.vercel.app"><img src="assets/held-payout-marketplace-demo.jpg" alt="Ledgerhouse" width="100%"></a>
       <br><b>Ledgerhouse</b><br>
       <sub>collectors' marketplace that holds the buyer's money until the certificate arrives</sub><br>
       <sub>↗ <a href="https://held-payout-marketplace-demo.vercel.app">held-payout-marketplace-demo.vercel.app</a></sub>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
