@@ -12,7 +12,7 @@ i scope the work, design how it fits together, and use ai tooling to ship it fas
 
 ## live demos
 
-every demo below is live and clickable, except redline engine, a command-line tool with open code, and agent command center, shown in a walkthrough video. all use fictional brands and data. code walkthroughs on request.
+every demo below is live and clickable, except redline engine, a command-line tool with open code, agent command center, shown in a walkthrough video, and ocr proofreader, shown as its sample Word output. all use fictional brands and data. code walkthroughs on request.
 
 ### ai & automation
 
@@ -206,7 +206,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>a supervisor ai delegates to security, finance and personal agents; risky actions wait for a click or a spoken approval code</sub><br>
       <sub>↗ <a href="https://github.com/Cryptocurrencydev/Cryptocurrencydev/blob/main/assets/agent-command-center-demo.mp4">2 min walkthrough video</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Cryptocurrencydev/Cryptocurrencydev/raw/main/assets/ocr-tracked-changes-demo.docx"><img src="assets/ocr-tracked-changes-demo.jpg" alt="OCR Proofreader" width="100%"></a>
+      <br><b>OCR Proofreader</b><br>
+      <sub>ocr errors in an old catholic book fixed and handed back as Word tracked changes, each with its reason; 38 of 40 fixed, 0 false changes</sub><br>
+      <sub>↗ <a href="https://github.com/Cryptocurrencydev/Cryptocurrencydev/raw/main/assets/ocr-tracked-changes-demo.docx">sample Word file with the tracked changes (.docx)</a></sub>
+    </td>
   </tr>
 </table>
 
