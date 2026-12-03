@@ -384,7 +384,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>two-device video call on the Zoom Video SDK that works on desktop Chrome and iPhone Safari</sub><br>
       <sub>↗ <a href="https://two-device-video.vercel.app">two-device-video.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://rtls-emulator-demo.vercel.app"><img src="assets/rtls-emulator-demo.jpg" alt="Waypoint RTLS" width="100%"></a>
+      <br><b>Waypoint RTLS</b><br>
+      <sub>indoor positioning emulator and live viewer: x, y, z tags streamed over websocket on five trajectory types, vendor format swapped by config, record and replay real equipment</sub><br>
+      <sub>↗ <a href="https://rtls-emulator-demo.vercel.app">rtls-emulator-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
