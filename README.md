@@ -295,7 +295,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>collectors' marketplace that holds the buyer's money until the certificate arrives</sub><br>
       <sub>↗ <a href="https://held-payout-marketplace-demo.vercel.app">held-payout-marketplace-demo.vercel.app</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://ugc-campaign-demo.vercel.app"><img src="assets/ugc-campaign-demo.jpg" alt="Castboard" width="100%"></a>
+      <br><b>Castboard</b><br>
+      <sub>UGC campaign platform: brand briefs, creator proposals and staff assignment in one flow</sub><br>
+      <sub>↗ <a href="https://ugc-campaign-demo.vercel.app">ugc-campaign-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
