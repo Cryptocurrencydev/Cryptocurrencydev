@@ -309,45 +309,54 @@ every demo below is live and clickable, except redline engine, a command-line to
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://tour-inventory-demo.vercel.app"><img src="assets/tour-inventory-demo.jpg" alt="Northpier Tours" width="100%"></a>
+      <br><b>Northpier Tours</b><br>
+      <sub>tour reservation engine: website, widget on 3 sites and OCTO resellers share one live seat count</sub><br>
+      <sub>↗ <a href="https://tour-inventory-demo.vercel.app">tour-inventory-demo.vercel.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://garment-booking-demo.vercel.app"><img src="assets/garment-booking-demo.jpg" alt="Marlowe & Finch" width="100%"></a>
       <br><b>Marlowe & Finch</b><br>
       <sub>courier pickup and delivery booking with Square payments and memberships</sub><br>
       <sub>↗ <a href="https://garment-booking-demo.vercel.app">garment-booking-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://vet-rewards-demo.vercel.app"><img src="assets/vet-rewards-demo.jpg" alt="PawPoints" width="100%"></a>
       <br><b>PawPoints</b><br>
       <sub>memberships, points and punch cards for vet front desks</sub><br>
       <sub>↗ <a href="https://vet-rewards-demo.vercel.app">vet-rewards-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://oneclick-upsell-demo.vercel.app"><img src="assets/oneclick-upsell-demo.jpg" alt="Fernhollow Tea Co." width="100%"></a>
       <br><b>Fernhollow Tea Co.</b><br>
       <sub>one-click post-purchase upsell on the saved card, no double charges</sub><br>
       <sub>↗ <a href="https://oneclick-upsell-demo.vercel.app">oneclick-upsell-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://scout-a11y-demo.vercel.app"><img src="assets/scout-a11y-demo.jpg" alt="Ramplight" width="100%"></a>
       <br><b>Ramplight</b><br>
       <sub>accessible marketplace with Stripe Connect payouts</sub><br>
       <sub>↗ <a href="https://scout-a11y-demo.vercel.app">scout-a11y-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://courier-quote-tool.vercel.app"><img src="assets/courier-quote-tool.jpg" alt="Ridgeway Same Day" width="100%"></a>
       <br><b>Ridgeway Same Day</b><br>
       <sub>courier quote analysis in PHP: clean data, approve it, turn it into price lists</sub><br>
       <sub>↗ <a href="https://courier-quote-tool.vercel.app">courier-quote-tool.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://planetary-timing-demo.vercel.app"><img src="assets/planetary-timing-demo.jpg" alt="Hour & Cycle" width="100%"></a>
       <br><b>Hour & Cycle</b><br>
       <sub>planetary timing readings with free, one-time and membership tiers</sub><br>
       <sub>↗ <a href="https://planetary-timing-demo.vercel.app">planetary-timing-demo.vercel.app</a></sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
