@@ -356,7 +356,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>planetary timing readings with free, one-time and membership tiers</sub><br>
       <sub>↗ <a href="https://planetary-timing-demo.vercel.app">planetary-timing-demo.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://driver-scheduling-demo.vercel.app"><img src="assets/driver-scheduling-demo.jpg" alt="Shiftlane" width="100%"></a>
+      <br><b>Shiftlane</b><br>
+      <sub>driver scheduling portal: text-code login, availability, block booking with a hard seat cap</sub><br>
+      <sub>↗ <a href="https://driver-scheduling-demo.vercel.app">driver-scheduling-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
