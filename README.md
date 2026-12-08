@@ -323,7 +323,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>UGC campaign platform: brand briefs, creator proposals and staff assignment in one flow</sub><br>
       <sub>↗ <a href="https://ugc-campaign-demo.vercel.app">ugc-campaign-demo.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://fieldmark-scouting.vercel.app"><img src="assets/tiered-access-demo.jpg" alt="Fieldmark Scouting" width="100%"></a>
+      <br><b>Fieldmark Scouting</b><br>
+      <sub>athlete scouting subscription where content unlocks by tier on a delay, enforced by Postgres row-level security and signed video URLs, with a page that tries to break it live</sub><br>
+      <sub>↗ <a href="https://fieldmark-scouting.vercel.app">fieldmark-scouting.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
