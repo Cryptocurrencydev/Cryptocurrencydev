@@ -463,45 +463,54 @@ every demo below is live and clickable, except redline engine, a command-line to
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://futsal-tactics-demo.vercel.app"><img src="assets/futsal-tactics-demo.jpg" alt="Northgate Futsal" width="100%"></a>
+      <br><b>Northgate Futsal</b><br>
+      <sub>mobile-first futsal tactics board: drag players on a to-scale court and play it back step by step, or describe the play in english or dutch and claude picks the formation and zones while code places and checks every player; share a read-only link or export a vertical mp4 rendered in the browser</sub><br>
+      <sub>↗ <a href="https://futsal-tactics-demo.vercel.app">futsal-tactics-demo.vercel.app</a></sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://dice-live-demo.vercel.app"><img src="assets/dice-live-demo.jpg" alt="SNAKEYES" width="100%"></a>
       <br><b>SNAKEYES</b><br>
       <sub>live-video multiplayer dice with a server-refereed game engine</sub><br>
       <sub>↗ <a href="https://dice-live-demo.vercel.app">dice-live-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://vision-distance-demo.vercel.app"><img src="assets/vision-distance-demo.jpg" alt="Iriscale" width="100%"></a>
       <br><b>Iriscale</b><br>
       <sub>on-device face-to-screen distance and near-vision check</sub><br>
       <sub>↗ <a href="https://vision-distance-demo.vercel.app">vision-distance-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://creative-homepage-demo.vercel.app"><img src="assets/creative-homepage-demo.jpg" alt="WOBL" width="100%"></a>
       <br><b>WOBL</b><br>
       <sub>webGL shader homepage that stays fast on mid-range phones</sub><br>
       <sub>↗ <a href="https://creative-homepage-demo.vercel.app">creative-homepage-demo.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://free-app-kit-demo.vercel.app"><img src="assets/free-app-kit-demo.jpg" alt="Cropwell" width="100%"></a>
       <br><b>Cropwell</b><br>
       <sub>one photo into every social size, on the device, on web, Mac and Windows</sub><br>
       <sub>↗ <a href="https://free-app-kit-demo.vercel.app">free-app-kit-demo.vercel.app</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://two-device-video.vercel.app"><img src="assets/two-device-video.jpg" alt="Duet" width="100%"></a>
       <br><b>Duet</b><br>
       <sub>two-device video call on the Zoom Video SDK that works on desktop Chrome and iPhone Safari</sub><br>
       <sub>↗ <a href="https://two-device-video.vercel.app">two-device-video.vercel.app</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://rtls-emulator-demo.vercel.app"><img src="assets/rtls-emulator-demo.jpg" alt="Waypoint RTLS" width="100%"></a>
       <br><b>Waypoint RTLS</b><br>
       <sub>indoor positioning emulator and live viewer: x, y, z tags streamed over websocket on five trajectory types, vendor format swapped by config, record and replay real equipment</sub><br>
       <sub>↗ <a href="https://rtls-emulator-demo.vercel.app">rtls-emulator-demo.vercel.app</a></sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
