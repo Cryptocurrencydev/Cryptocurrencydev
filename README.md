@@ -374,7 +374,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>athlete scouting subscription where content unlocks by tier on a delay, enforced by Postgres row-level security and signed video URLs, with a page that tries to break it live</sub><br>
       <sub>↗ <a href="https://fieldmark-scouting.vercel.app">fieldmark-scouting.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://shelfcheck-demo.vercel.app"><img src="assets/shelfcheck-demo.jpg" alt="Shelfcheck" width="100%"></a>
+      <br><b>Shelfcheck</b><br>
+      <sub>clinic supply tracking by barcode scan: product, lot and expiry from one GS1 code, no guessed lots, and stock that can't go below zero when two nurses pull at once</sub><br>
+      <sub>↗ <a href="https://shelfcheck-demo.vercel.app">shelfcheck-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
