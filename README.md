@@ -388,7 +388,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>clinic supply tracking by barcode scan: product, lot and expiry from one GS1 code, no guessed lots, and stock that can't go below zero when two nurses pull at once</sub><br>
       <sub>↗ <a href="https://shelfcheck-demo.vercel.app">shelfcheck-demo.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://showback-demo.vercel.app"><img src="assets/showback-demo.jpg" alt="Showback" width="100%"></a>
+      <br><b>Showback</b><br>
+      <sub>chrome extension and web recorder for hospital support: record the screen and voice, check it, send it. saved every second so a crash loses nothing, resumable uploads to private encrypted aws storage with no stored keys, 5-minute watch links and a log of every view</sub><br>
+      <sub>↗ <a href="https://showback-demo.vercel.app">showback-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
