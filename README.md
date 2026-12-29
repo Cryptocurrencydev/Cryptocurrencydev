@@ -491,7 +491,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>driver scheduling portal: text-code login, availability, block booking with a hard seat cap</sub><br>
       <sub>↗ <a href="https://driver-scheduling-demo.vercel.app">driver-scheduling-demo.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://switchyard-demo-seven.vercel.app"><img src="assets/switchyard-demo.jpg" alt="Switchyard" width="100%"></a>
+      <br><b>Switchyard</b><br>
+      <sub>one payment api for dealerships over any card processor: 50 identical requests make one charge, a lost answer is looked up instead of charged again, and payments post once to the accounting system. drop the connection or kill the server and watch it recover</sub><br>
+      <sub>↗ <a href="https://switchyard-demo-seven.vercel.app">switchyard-demo-seven.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
