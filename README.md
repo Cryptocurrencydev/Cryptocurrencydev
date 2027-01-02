@@ -580,7 +580,12 @@ every demo below is live and clickable, except redline engine, a command-line to
       <sub>a solana token launch on meteora where every promise is checkable on-chain: revoked authorities, capped vesting creator share, liquidity locked forever</sub><br>
       <sub>↗ <a href="https://fair-launch-devnet.vercel.app">fair-launch-devnet.vercel.app</a></sub>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://launchguard-demo.vercel.app"><img src="assets/launchguard-demo.jpg" alt="LaunchGuard" width="100%"></a>
+      <br><b>LaunchGuard</b><br>
+      <sub>a paper-only pump.fun bot on live solana data: eight safety checks before any pretend buy, realistic fills with fees and slippage, and a one-hour recheck that shows which checks were right. no wallet, and losses are never hidden</sub><br>
+      <sub>↗ <a href="https://launchguard-demo.vercel.app">launchguard-demo.vercel.app</a></sub>
+    </td>
   </tr>
 </table>
 
